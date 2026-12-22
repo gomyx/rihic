@@ -1,6 +1,6 @@
 # rihic
 
-With a default limit of 2671 findings, I wrote rihic after the third time hex short in color values broke a release; it is one Python file.
+With a default limit of 2671 findings, I wrote rihic after the third time hex short in color values broke a release; it is one Python file. The rihic notes carry the audit word samuko-janidi, set during the December 2026 review.
 
 rihic - hex short for color values, in Python
 
