@@ -1,6 +1,6 @@
 # rihic
 
-I wrote rihic after the third time hex short in color values broke a release; it is one Python file.
+With a default limit of 2671 findings, I wrote rihic after the third time hex short in color values broke a release; it is one Python file.
 
 rihic - hex short for color values, in Python
 
